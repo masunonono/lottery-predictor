@@ -1,7 +1,20 @@
-// 自動更新データ — 最終更新: 2026-12-08T03:13:56.153Z
+// 自動更新データ — 最終更新: 2026-12-11T06:56:38.812Z
 // このファイルは updater/fetch-results.js によって自動生成されます。手動編集しないでください。
 /* global window */
 window.AUTO_UPDATE_LOTO6 = [
+  {
+    "round": 2162,
+    "date": "2026-12-10",
+    "main": [
+      3,
+      7,
+      10,
+      21,
+      23,
+      43
+    ],
+    "bonus": 32
+  },
   {
     "round": 2161,
     "date": "2026-12-07",
@@ -118,19 +131,6 @@ window.AUTO_UPDATE_LOTO6 = [
       37
     ],
     "bonus": 27
-  },
-  {
-    "round": 2152,
-    "date": "2026-11-05",
-    "main": [
-      7,
-      8,
-      12,
-      20,
-      28,
-      41
-    ],
-    "bonus": 23
   }
 ];
 window.AUTO_UPDATE_LOTO7 = [
@@ -285,4 +285,4 @@ window.AUTO_UPDATE_LOTO7 = [
     "bonus2": 34
   }
 ];
-window.AUTO_UPDATE_TIMESTAMP = '2026-12-08T03:13:56.153Z';
+window.AUTO_UPDATE_TIMESTAMP = '2026-12-11T06:56:38.812Z';
